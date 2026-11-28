@@ -1,6 +1,7 @@
 # deeperHeadings
 
-Zero-dependency Python 3.11 CLI tool to demote Markdown ATX headings by one level in every `.md` file that contains at least one H1 (`#`) heading.
+Tool to get rid of all top level (one hashtag character) headings in a directory tree (e.g. Obsidian Vault) by demoting all Markdown hashtag headings by one level (that is prepend one # character) in every `.md` file that contains at least one H1 (`#`) heading.
+Why? I did it b/c a wanted to from now on include level 1 headings in my Quick switcher search, but the old ones where not made for that.
 
 ## Usage
 
